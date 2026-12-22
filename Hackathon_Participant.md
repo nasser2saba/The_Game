@@ -89,38 +89,12 @@ fijn om opnieuw aan een activiteit van BeCode deel te nemen.
 
 ## 3. Bewijsmateriaal
 
-  -----------------------------------------------------------------------
-  Vereist bewijs          Status                  Toelichting
-  ----------------------- ----------------------- -----------------------
-  Certificaat of bewijs   Beschikbaar als         Ik ontving na mijn
-  van deelname op naam    e-mailbewijs            inschrijving via
-                                                  Eventbrite een e-mail
-                                                  met mijn ticket. Die
-                                                  e-mail kan als bewijs
-                                                  van mijn
-                                                  inschrijving/deelname
-                                                  worden toegevoegd.
-
-  Naam, organisator en    Vermeld                 VibeHack -- Prompting
-  datum van de hackathon                          Inclusion,
-                                                  georganiseerd door
-                                                  BeCode en Eqla bij
-                                                  BeCentral.
-
-  Beschrijving van het    Opgenomen               Zie de beschrijving van
-  teamconcept                                     EasyCare hierboven.
-
-  Screenshot of link naar Niet beschikbaar        De website werd
-  het project                                     aangemaakt op de laptop
-                                                  van een teamgenoot. Ik
-                                                  heb geen contact meer
-                                                  met die persoon en weet
-                                                  niet of het project
-                                                  bewaard is gebleven.
-                                                  Daarom kan ik momenteel
-                                                  geen screenshot of
-                                                  projectlink toevoegen.
-  -----------------------------------------------------------------------
+| Vereist bewijs | Status | Toelichting |
+|---|---|---|
+| Certificaat of bewijs van deelname op naam | Beschikbaar als e-mailbewijs | Ik ontving na mijn inschrijving via Eventbrite een e-mail met mijn ticket. Die e-mail kan als bewijs van mijn inschrijving/deelname worden toegevoegd. |
+| Naam, organisator en datum van de hackathon | Vermeld | VibeHack -- Prompting Inclusion, georganiseerd door BeCode en Eqla bij BeCentral. |
+| Beschrijving van het teamconcept | Opgenomen | Zie de beschrijving van EasyCare hierboven. |
+| Screenshot of link naar het project | Niet beschikbaar | De website werd aangemaakt op de laptop van een teamgenoot. Ik heb geen contact meer met die persoon en weet niet of het project bewaard is gebleven. Daarom kan ik momenteel geen screenshot of projectlink toevoegen. |
 
 
 
