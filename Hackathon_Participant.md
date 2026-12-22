@@ -1,4 +1,4 @@
-# Hackathon Participant --- VibeHack: Prompting Inclusion
+# Hackathon Participant - VibeHack: Prompting Inclusion
 
 **Challenge:** Hackathon Participant\
 **Score:** ⭐⭐ (2 sterren)\
