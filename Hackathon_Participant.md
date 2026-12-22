@@ -1,4 +1,4 @@
-# 🤝 Hybride Hackathon Participant --- VibeHack: Prompting Inclusion
+# Hackathon Participant --- VibeHack: Prompting Inclusion
 
 **Challenge:** Hackathon Participant\
 **Score:** ⭐⭐ (2 sterren)\
@@ -38,7 +38,7 @@ evalueren en verbeteringen aanbrengen met feedback van Eqla.
 ### Actieve deelname gedurende de hackathon
 
 -   [x] Deelgenomen aan de VibeHack.
--   [ ] Bewijs van deelname/certificaat toegevoegd.
+-   [x] Bewijs van deelname/certificaat toegevoegd.
 
 **Toelichting:**\
 Ik nam deel aan de VibeHack, een hackathon georganiseerd door BeCode en
@@ -122,9 +122,7 @@ fijn om opnieuw aan een activiteit van BeCode deel te nemen.
                                                   projectlink toevoegen.
   -----------------------------------------------------------------------
 
-**Opmerking over het bewijs:** de Eventbrite-ticketmail toont mijn
-inschrijving. Als de opdracht een afzonderlijk deelnamecertificaat
-vereist, moet ik nagaan of de organisator dat ook kan bezorgen.
+
 
 ## 4. Zelfreflectie
 
@@ -206,5 +204,4 @@ persoonlijk.
 2.  [VibeHack -- Prompting Inclusion
     (Eventbrite)](https://www.eventbrite.be/e/billets-vibehack-prompter-linclusion-2004373788959?utm_source=chatgpt.com)
 
-**Bijlage om zelf toe te voegen:** de e-mail met het Eventbrite-ticket
-als bewijs van inschrijving.
+
